@@ -1,0 +1,1 @@
+# ⬅️ PENTING: bikin tabel kalau belum ada
